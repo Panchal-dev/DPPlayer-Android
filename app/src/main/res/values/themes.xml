@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DPPlayer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/mx_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/mx_accent</item>
+    </style>
+
+    <style name="Theme.DPPlayer.Launch" parent="Theme.DPPlayer">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:windowSplashScreenBackground">#080B14</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_fg</item>
+    </style>
+
+    <style name="Theme.DPPlayer.Player" parent="Theme.DPPlayer">
+        <item name="android:windowBackground">#FF000000</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

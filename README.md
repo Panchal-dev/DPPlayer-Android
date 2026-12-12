@@ -4,7 +4,7 @@
 <h1 align="center">DP Player for Android</h1>
 <p align="center"><strong>Move the controls where your thumb can reach them.</strong><br>
 Play local videos and music, browse network shares and adjust playback speed with one hand.</p>
-<p align="center">Android 7.0+ &nbsp; · &nbsp; Version 3.0.0 &nbsp; · &nbsp; <a href="#gesture-guide">Gesture guide</a> &nbsp; · &nbsp; <a href="https://github.com/Panchal-dev/DPPlayer-Android/issues/new">Report a bug</a></p>
+<p align="center">Android 7.0+ &nbsp; &middot; &nbsp; Version 3.0.0 &nbsp; &middot; &nbsp; <a href="#gesture-guide">Gesture guide</a> &nbsp; &middot; &nbsp; <a href="https://github.com/Panchal-dev/DPPlayer-Android/issues/new">Report a bug</a></p>
 
 ![Landscape control editor with the Lock button selected and size, opacity and position controls open](assets/editor.png)
 
@@ -40,4 +40,17 @@ Screenshots show the Android app using a generated test clip. The timer is part 
 
 [Open an issue](https://github.com/Panchal-dev/DPPlayer-Android/issues/new) with your Android version, the media format and steps to reproduce the problem. Use a public sample. Keep private media, credentials, server addresses and unedited logs out of public reports.
 
-This repository hosts the product guide and screenshots for the main edition. It contains no application source code or APK.
+## Build the Android app
+
+Use JDK 17 and Android SDK 36. Configure the SDK in Android Studio or set ANDROID_HOME. From the repository root run the following commands, using gradlew.bat on Windows.
+
+~~~sh
+./gradlew testDebugUnitTest
+./gradlew :app:assembleDebug -PsingleAbi=arm64-v8a
+~~~
+
+Find the APK under app/build/outputs/apk/debug. Local builds use a debug key unless you configure release signing. Keep signing files and passwords outside version control.
+
+The app module hosts navigation. Core modules handle playback, networking, storage, shared UI and models. Feature modules contain the library, player, settings and playlists.
+
+See [third-party notices](NOTICE.md) for dependency credits and licenses.

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mx_bg">#FF000000</color>
+    <color name="mx_surface">#FF141414</color>
+    <color name="mx_accent">#FFFF9850</color>
+    <color name="mx_fab">#FFD34232</color>
+</resources>
